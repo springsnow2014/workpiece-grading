@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 题目、图纸、答案、密码一律不进仓库
+/data/
+*.sqlite*
+*.xlsx
+*.jpg
+*.png
+*.pdf
+*password*
+.env
+启动.command
